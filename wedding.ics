@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wedding invitation//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-20270411-js-ch@chaehyeon-jeong.github.io
+DTSTAMP:20261229T000000Z
+DTSTART:20270411T023000Z
+DTEND:20270411T040000Z
+SUMMARY:염주선 ♥ 정채현 결혼식
+LOCATION:JK아트컨벤션 그랜드홀 (서울 영등포구 문래로 164 SK리더스뷰 4층)
+DESCRIPTION:모바일 청첩장 https://chaehyeon-jeong.github.io/wedding_invitation/
+URL:https://chaehyeon-jeong.github.io/wedding_invitation/
+END:VEVENT
+END:VCALENDAR
